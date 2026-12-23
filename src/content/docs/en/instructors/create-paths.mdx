@@ -1,0 +1,104 @@
+---
+title: Create a path for your organization
+description: Put together a path of labs, documents, videos, texts and links, publish it to your organization, then correct it or archive it.
+sidebar:
+  order: 8
+---
+
+import { Steps } from '@astrojs/starlight/components';
+
+A **path** is a series of steps each learner follows alone, at their own pace. Yours is only visible
+to your organization. For training you teach live, compose a
+[programme](/en/instructors/tracks-learning-paths/) instead.
+
+Before you start, you need the same access as for Scenario Studio
+(see [Your first scenario](/en/instructors/studio-first-scenario/)).
+
+## Create the path
+
+<Steps>
+
+1. In the sidebar, open **Studio**, then **Path editor**.
+
+2. Click **New path**.
+
+3. Enter a **Title** and choose the **Main language**: what readers see when a text doesn't exist in
+   their language.
+
+4. Click **Create path**. The editor opens, with the path's content on one side and the form on the
+   other.
+
+5. Fill in the **Details**: the **Description** is needed to publish, the rest is optional.
+
+</Steps>
+
+Everything saves automatically to a draft. Until you publish it, only the people who can manage
+paths see it.
+
+## Add the steps
+
+<Steps>
+
+1. Click **Add a chapter** and give it a **Title**.
+
+2. Click **Add a step** and choose its content:
+
+   | Content | What you provide |
+   |---|---|
+   | **Lab** | A published scenario, from the Klastro catalog or your Studio. Assessment scenarios are not offered. |
+   | **Document** or **Video** | A link, or a file of 32 MB at most. Link a video rather than uploading it. |
+   | **Reading** | A text in Markdown, shown on the page. |
+   | **Link** | An address that starts with `https://`. |
+
+3. Put the chapters and steps in order with the arrows.
+
+4. If a step needs another one first, add it under **Steps to complete first**.
+
+</Steps>
+
+A path has 20 chapters and 100 steps at most. Every step counts towards the learner's progress.
+
+:::tip[Leave the order open]
+Under **Details**, **Order of steps** offers **Guided** (a step opens once its prerequisites are
+complete) or **Free** (every step is open).
+:::
+
+## Translate the path
+
+Pick the other language at the top of the editor, then fill in the texts you want to translate.
+Translating is optional: without it, readers see the main language. A document or a video can also
+have one file per language.
+
+## Publish
+
+<Steps>
+
+1. Click **Preview** to see the page as a learner would. Labs don't launch from the preview.
+
+2. Click **Publish**. If something is missing, a list of things to fix appears: click one to go to
+   it.
+
+3. Confirm with **Publish**. Your whole organization sees the path at once, under **Learn**, then
+   **Paths**.
+
+</Steps>
+
+## Change a published path
+
+Your changes stay in the draft, and the list shows **Unpublished changes**. Click **Publish** again
+to show them to learners. They keep their progress. If you added steps, those who had finished will
+need to do them to get back to 100%.
+
+If someone else changes the path at the same time as you, the editor asks you to reload it instead
+of overwriting their work.
+
+## Archive or delete
+
+In the list of paths, open the row's menu:
+
+- **Archive** takes a published path off the list. Learners who started it can finish it, and you can
+  publish it again later;
+- **Delete draft** removes a path that was never published. This can't be undone.
+
+If your organization loses access to Scenario Studio, your published paths stay online and you can
+still archive them.

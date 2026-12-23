@@ -39,13 +39,14 @@ Le serveur MCP de Klastro expose les outils ci-dessous. Votre client IA les list
 | `record_challenge_result` | Enregistre un challenge terminé dans votre historique. | Écriture | Non |
 | `list_challenge_history` | Liste vos challenges terminés, du plus récent au plus ancien. | Lecture | Non |
 
-## Parcours de certification
+## Parcours
 
 | Outil | Ce qu’il fait | Autorisation | Crédits |
 |---|---|---|---|
-| `list_learning_paths` | Liste les parcours de certification avec votre progression. | Lecture | Non |
-| `get_learning_path` | Renvoie les étapes d’un parcours et votre progression. | Lecture | Non |
-| `update_learning_path_progress` | Marque une étape comme commencée ou terminée, ou la réinitialise. Une étape ne peut être terminée qu’une fois ses prérequis terminés. | Écriture | Non |
+| `list_paths` | Liste les parcours de Klastro et de votre organisation, avec votre progression. | Lecture | Non |
+| `get_path` | Renvoie les étapes d’un parcours et votre progression. | Lecture | Non |
+| `get_path_file` | Renvoie un lien temporaire vers un fichier d’un parcours. | Lecture | Non |
+| `update_path_progress` | Marque une étape comme commencée ou terminée, ou la réinitialise. Une étape ne peut être terminée qu’une fois ses prérequis terminés. | Écriture | Non |
 
 ## Modèles d’Assessment (recruteurs)
 
