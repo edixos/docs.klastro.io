@@ -1,0 +1,107 @@
+---
+title: Créer un parcours pour votre organisation
+description: Composez un parcours de labs, documents, vidéos, textes et liens, publiez-le pour votre organisation, puis corrigez-le ou archivez-le.
+sidebar:
+  order: 8
+---
+
+import { Steps } from '@astrojs/starlight/components';
+
+Un **parcours** est une suite d’étapes que chaque apprenant suit seul, à son rythme. Le vôtre n’est
+visible que par votre organisation. Pour une formation animée en direct, composez plutôt un
+[programme](/instructors/tracks-learning-paths/).
+
+Avant de commencer, il vous faut le même accès que pour Scenario Studio
+(voir [Votre premier scénario](/instructors/studio-first-scenario/)).
+
+## Créer le parcours
+
+<Steps>
+
+1. Dans le menu latéral, ouvrez **Studio**, puis **Éditeur de parcours**.
+
+2. Cliquez sur **Nouveau parcours**.
+
+3. Saisissez un **Titre** et choisissez la **Langue principale** : celle que voient les lecteurs quand
+   un texte n’existe pas dans leur langue.
+
+4. Cliquez sur **Créer le parcours**. L’éditeur s’ouvre, avec le contenu du parcours d’un côté et le
+   formulaire de l’autre.
+
+5. Remplissez la **Présentation** : la **Description** est nécessaire pour publier, le reste est
+   facultatif.
+
+</Steps>
+
+Tout est enregistré automatiquement dans un brouillon. Personne ne le voit avant la publication, en
+dehors des personnes qui peuvent gérer les parcours.
+
+## Ajouter les étapes
+
+<Steps>
+
+1. Cliquez sur **Ajouter un chapitre** et donnez-lui un **Titre**.
+
+2. Cliquez sur **Ajouter une étape** et choisissez son contenu :
+
+   | Contenu | Ce que vous fournissez |
+   |---|---|
+   | **Lab** | Un scénario publié, du catalogue Klastro ou de votre Studio. Les scénarios de type Assessment ne sont pas proposés. |
+   | **Document** ou **Vidéo** | Un lien, ou un fichier de 32 Mo au maximum. Pour une vidéo, préférez un lien. |
+   | **Lecture** | Un texte en Markdown, affiché dans la page. |
+   | **Lien** | Une adresse qui commence par `https://`. |
+
+3. Rangez les chapitres et les étapes avec les flèches.
+
+4. Si une étape en demande une autre, ajoutez-la dans **Étapes à terminer avant**.
+
+</Steps>
+
+Un parcours a 20 chapitres et 100 étapes au plus. Toutes les étapes comptent dans la progression de
+l’apprenant.
+
+:::tip[Laisser le choix de l’ordre]
+Dans **Présentation**, **Ordre des étapes** propose **Guidé** (une étape s’ouvre quand ses prérequis
+sont terminés) ou **Libre** (toutes les étapes sont ouvertes).
+:::
+
+## Traduire le parcours
+
+Choisissez l’autre langue en haut de l’éditeur, puis remplissez les textes que vous voulez traduire.
+La traduction est facultative : sans elle, les lecteurs voient la langue principale. Un document ou
+une vidéo peut aussi avoir un fichier par langue.
+
+## Publier
+
+<Steps>
+
+1. Cliquez sur **Aperçu** pour voir la page comme un apprenant. Les labs ne se lancent pas depuis
+   l’aperçu.
+
+2. Cliquez sur **Publier**. S’il manque quelque chose, la liste des points à corriger s’affiche :
+   cliquez sur l’un d’eux pour y aller.
+
+3. Confirmez avec **Publier**. Toute votre organisation voit aussitôt le parcours dans **Apprendre**,
+   puis **Parcours**.
+
+</Steps>
+
+## Modifier un parcours publié
+
+Vos modifications restent dans le brouillon, et la liste affiche **Modifications non publiées**.
+Cliquez de nouveau sur **Publier** pour les montrer aux apprenants. Ils gardent leur progression. Si
+vous avez ajouté des étapes, ceux qui avaient terminé devront les faire pour revenir à 100 %.
+
+Si une autre personne modifie le parcours en même temps que vous, l’éditeur vous demande de le
+recharger au lieu d’écraser son travail.
+
+## Archiver ou supprimer
+
+Dans la liste des parcours, ouvrez le menu de la ligne :
+
+- **Archiver** retire un parcours publié de la liste. Les apprenants qui l’ont commencé peuvent le
+  terminer, et vous pourrez le publier à nouveau ;
+- **Supprimer le brouillon** efface un parcours qui n’a jamais été publié. C’est définitif.
+
+Si votre organisation perd l’accès à Scenario Studio, vos parcours publiés restent en ligne et vous
+pouvez toujours les archiver.

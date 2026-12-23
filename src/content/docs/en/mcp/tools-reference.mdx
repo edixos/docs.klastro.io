@@ -39,13 +39,14 @@ The Klastro MCP server exposes the tools below. Your AI client lists them under 
 | `record_challenge_result` | Saves a finished challenge to your challenge history. | Write | No |
 | `list_challenge_history` | Lists your finished challenges, newest first. | Read | No |
 
-## Learning paths
+## Paths
 
 | Tool | What it does | Permission | Credits |
 |---|---|---|---|
-| `list_learning_paths` | Lists the certification learning paths with your progress. | Read | No |
-| `get_learning_path` | Returns one path's steps and your progress through it. | Read | No |
-| `update_learning_path_progress` | Marks a step as started or complete, or resets it. A step can only be completed once its prerequisites are. | Write | No |
+| `list_paths` | Lists Klastro's paths and your organization's, with your progress. | Read | No |
+| `get_path` | Returns one path's steps and your progress through it. | Read | No |
+| `get_path_file` | Returns a short-lived link to a file of a path. | Read | No |
+| `update_path_progress` | Marks a step as started or complete, or resets it. A step can only be completed once its prerequisites are. | Write | No |
 
 ## Assessment templates (recruiters)
 

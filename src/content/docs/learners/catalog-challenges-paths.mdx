@@ -1,13 +1,13 @@
 ---
 title: Catalogue, challenges et parcours
-description: Trouver un scénario dans le catalogue, passer un challenge noté, explorer un playground et suivre un parcours de certification.
+description: Trouver un scénario dans le catalogue, passer un challenge noté, explorer un playground et suivre un parcours.
 sidebar:
   order: 4
 ---
 
 import { Steps } from '@astrojs/starlight/components';
 
-Le menu **Apprendre** de la barre latérale regroupe tout ce que vous pouvez lancer seul : **Tutoriels**, **Challenges**, **Playgrounds** et **Parcours de certification**. Si vous débutez, commencez par [Votre premier lab](/learners/first-lab/).
+Le menu **Apprendre** de la barre latérale regroupe tout ce que vous pouvez lancer seul : **Tutoriels**, **Challenges**, **Playgrounds** et **Parcours**. Si vous débutez, commencez par [Votre premier lab](/learners/first-lab/).
 
 ## Trouver un scénario dans le catalogue
 
@@ -86,19 +86,19 @@ Vous ne pouvez avoir qu’un seul lab en cours par scénario. Si vous en avez d�
 
 Votre forfait limite aussi le nombre de sessions simultanées. Si vous l’atteignez, la fenêtre **Limite de sessions atteinte** liste vos **Sessions en cours** : cliquez sur **Mettre en pause** ou **Arrêter** sur l’une d’elles, puis sur **Réessayer**.
 
-## Suivre un parcours de certification
+## Suivre un parcours
 
-Un parcours de certification est une feuille de route d’étapes, de la première notion à la préparation à l’examen.
+Un parcours est une suite d’étapes à faire dans l’ordre : des labs, mais aussi des documents, des vidéos, des textes et des liens. Les parcours marqués **Officiel** viennent de Klastro et préparent par exemple une certification. Les autres sont créés par votre organisation, et elle seule les voit.
 
 <Steps>
 
-1. Dans **Apprendre**, cliquez sur **Parcours de certification**.
+1. Dans **Apprendre**, cliquez sur **Parcours**.
 
-2. Filtrez au besoin par **Domaine** et par **Niveau**, puis cliquez sur **Commencer** sur un parcours (ou **Reprendre** si vous l’avez entamé).
+2. Filtrez au besoin par **Type** et par **Domaine**, puis ouvrez un parcours. En haut de la page, **Reprendre** vous ramène à celui que vous avez entamé.
 
-3. La page du parcours affiche votre **Progression** et la liste des étapes. Chaque étape est **Prête**, **Verrouillée**, **Terminée** ou **Indisponible**.
+3. La page du parcours affiche votre **Progression** et les étapes, regroupées en chapitres. Une étape peut être **Prête**, **Commencée**, **Verrouillée**, **Terminée** ou **Indisponible**.
 
-4. Sur une étape **Prête**, cliquez sur le bouton de lancement pour ouvrir le lab correspondant.
+4. Ouvrez une étape **Prête** : le bouton lance le lab, ou affiche le document, la vidéo, le texte ou le lien.
 
 5. Une fois l’étape faite, cliquez sur **Marquer terminée**. Vous pouvez revenir en arrière avec **Annuler**.
 
@@ -106,11 +106,13 @@ Un parcours de certification est une feuille de route d’étapes, de la premiè
 
 Quelques règles à connaître :
 
-- Une étape **Verrouillée** indique **À terminer d’abord** suivi des étapes prérequises.
+- Toutes les étapes comptent dans la progression, y compris les documents et les vidéos.
+- Une étape **Verrouillée** indique **À terminer d’abord**, suivi des étapes prérequises.
 - Une étape **Indisponible** porte sur un scénario absent du catalogue de votre organisation.
 - Dans un lab lancé depuis un parcours, le bouton **Retour au parcours** vous y ramène ; la session reste ouverte.
 - Quand vous terminez un tutoriel lancé depuis un parcours, l’étape est cochée automatiquement et l’environnement est arrêté.
+- Un parcours **Archivé** n’accepte plus de nouveaux participants. Si vous l’avez commencé, vous pouvez le terminer.
 
 :::note[Des jalons, pas des certifications]
-La progression est déclarée par vous : ce sont des jalons, pas des certifications. Ces parcours sont une pratique indépendante, ni affiliée ni approuvée par les organismes de certification.
+La progression est déclarée par vous : ce sont des jalons, pas des certifications. Les parcours de certification sont une pratique indépendante, ni affiliée ni approuvée par les organismes de certification.
 :::
