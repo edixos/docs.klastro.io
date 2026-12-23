@@ -109,6 +109,22 @@ The Klastro MCP server exposes the tools below. Your AI client lists them under 
 | `test_task_validation` | Runs one task's checks against the preview. Not scored and not billed. | Write | No |
 | `get_task_validation` | Returns the result of a check run started with `test_task_validation`. | Read | No |
 
+## Path editor (authors)
+
+These tools manage your organization's paths, under the same conditions as the [path editor](/en/instructors/create-paths/). Klastro's own paths can't be changed this way.
+
+| Tool | What it does | Permission | Credits |
+|---|---|---|---|
+| `list_path_drafts` | Lists the organization's paths, published or not. | Read | No |
+| `get_path_draft` | Returns one path as last saved, with what is left to fix before publishing. | Read | No |
+| `create_path_draft` | Creates a path. Learners don't see it until it is published. | Write | No |
+| `save_path_draft` | Replaces a path's draft. Refused if someone else changed it since you read it. | Write | No |
+| `publish_path` | Shows the draft to the whole organization, at once. | Write | No |
+| `archive_path` | Takes a published path off the list. Learners who started it keep it. | Write | No |
+| `delete_path_draft` | Deletes a path that was never published. Cannot be undone. | Write | No |
+
+A document or a video can be a link. To upload a file, use the path editor.
+
 ## Not available through MCP
 
 Billing and credits, seats, vouchers, organization and member management, invitations, training cohorts, the help desk, legal documents and profile settings. Use app.klastro.io for these.
