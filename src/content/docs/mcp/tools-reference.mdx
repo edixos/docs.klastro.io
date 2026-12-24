@@ -109,6 +109,22 @@ Le serveur MCP de Klastro expose les outils ci-dessous. Votre client IA les list
 | `test_task_validation` | Exécute les vérifications d’une tâche dans l’aperçu. Ni noté, ni facturé. | Écriture | Non |
 | `get_task_validation` | Renvoie le résultat d’une vérification lancée avec `test_task_validation`. | Lecture | Non |
 
+## Éditeur de parcours (auteurs)
+
+Ces outils gèrent les parcours de votre organisation, aux mêmes conditions que l’[éditeur de parcours](/instructors/create-paths/). Ils ne permettent pas de modifier les parcours de Klastro.
+
+| Outil | Ce qu’il fait | Autorisation | Crédits |
+|---|---|---|---|
+| `list_path_drafts` | Liste les parcours de l’organisation, publiés ou non. | Lecture | Non |
+| `get_path_draft` | Renvoie un parcours tel qu’il a été enregistré, avec ce qu’il reste à corriger avant de le publier. | Lecture | Non |
+| `create_path_draft` | Crée un parcours. Les apprenants ne le voient pas avant sa publication. | Écriture | Non |
+| `save_path_draft` | Remplace le brouillon d’un parcours. Refusé si quelqu’un l’a modifié depuis votre lecture. | Écriture | Non |
+| `publish_path` | Montre aussitôt le brouillon à toute l’organisation. | Écriture | Non |
+| `archive_path` | Retire un parcours publié de la liste. Les apprenants qui l’ont commencé le gardent. | Écriture | Non |
+| `delete_path_draft` | Supprime un parcours jamais publié. C’est définitif. | Écriture | Non |
+
+Un document ou une vidéo peut être un lien. Pour envoyer un fichier, utilisez l’éditeur de parcours.
+
 ## Non disponible par MCP
 
 La facturation et les crédits, les licences, les bons de crédit, la gestion de l’organisation et des membres, les invitations, les sessions de formation, l’assistance, les documents juridiques et les paramètres de profil. Utilisez app.klastro.io pour ces sujets.
