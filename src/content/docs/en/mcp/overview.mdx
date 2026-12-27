@@ -15,7 +15,7 @@ https://mcp.klastro.io/mcp
 
 ## What you can do with it
 
-The assistant works with the same features you see in the app, for the organization you choose when you connect it:
+The assistant works with the same features you see in the app, in the organizations you choose when you connect it:
 
 - **Browse the catalog**: list scenarios and read their details.
 - **Practise**: start a lab, pause, resume or end it, submit a task for grading, reveal a hint, keep notes, and review your challenge history.
@@ -28,17 +28,26 @@ For example, you can ask: *"List the Kubernetes scenarios available to me"*, *"W
 
 The full list is in the [tools reference](/en/mcp/tools-reference/). Billing, organization administration, invitations, legal documents and profile settings are **not** available through MCP; use the app for those.
 
+## Who can use it
+
+MCP access is decided for each organization you belong to:
+
+- **Enterprise**: every member has it, with nothing to request.
+- **Community, Pro and Instructor**: it is off until Klastro turns it on for you. To ask for it, [open a support ticket](/en/support/open-ticket/) and name the organization.
+
+Access ends immediately when you leave the organization, when its Enterprise contract ends, or when Klastro withdraws it. Connections you had already approved stop working there too.
+
 ## How access works
 
 ### You sign in with your Klastro account
 
 There is no API key to copy. The first time your assistant calls Klastro, it opens your browser on the Klastro sign-in page. You sign in as usual, then a consent screen asks you to approve the connection. The assistant never sees your password.
 
-### You choose the organization and the permissions
+### You choose the organizations and the permissions
 
 The consent screen, titled after the application (for example *"Claude Code wants to access your Klastro account"*), asks you to choose:
 
-- **Organization**: the application will act only in this organization. To work in another one, connect again and pick it.
+- **Organizations**: tick one or more. The application can act only in those you tick. All your organizations are listed; those marked **Disabled** do not have MCP access and cannot be ticked. To change your choice later, connect again.
 - **Permissions**:
 
   | Permission | What it allows |
@@ -63,7 +72,7 @@ Only authorize applications that you have just started yourself. An assistant wi
 
 ### You can revoke access at any time
 
-Your **Profile** page lists every application you have authorized under **Connected applications**, with its permissions and organization. Select **Revoke** next to one to cut its access immediately: its tokens stop working and it has to ask for your authorization again.
+Your **Profile** page lists every application you have authorized under **Connected applications**, with its permissions and organizations. Select **Revoke** next to one to cut its access immediately: its tokens stop working and it has to ask for your authorization again.
 
 ### Usage limits
 

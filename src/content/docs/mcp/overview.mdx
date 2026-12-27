@@ -15,7 +15,7 @@ https://mcp.klastro.io/mcp
 
 ## Ce que vous pouvez faire
 
-L’assistant utilise les mêmes fonctionnalités que celles de l’application, dans l’organisation que vous choisissez au moment de le connecter :
+L’assistant utilise les mêmes fonctionnalités que celles de l’application, dans les organisations que vous choisissez au moment de le connecter :
 
 - **Parcourir le catalogue** : lister les scénarios et consulter leur détail.
 - **Vous entraîner** : lancer un lab, le mettre en pause, le reprendre ou l’arrêter, soumettre une tâche à la correction, révéler un indice, prendre des notes et consulter l’historique de vos challenges.
@@ -28,17 +28,26 @@ Par exemple : *« Liste les scénarios Kubernetes auxquels j’ai accès �
 
 La liste complète figure dans la [référence des outils](/mcp/tools-reference/). La facturation, l’administration de l’organisation, les invitations, les documents juridiques et les paramètres de profil **ne sont pas** accessibles par MCP : utilisez l’application pour ces sujets.
 
+## Qui peut l’utiliser
+
+L’accès MCP se décide pour chaque organisation dont vous êtes membre :
+
+- **Enterprise** : tous les membres l’ont, sans demande à faire.
+- **Community, Pro et Instructor** : il est désactivé tant que Klastro ne l’a pas activé pour vous. Pour le demander, [ouvrez un ticket d’assistance](/support/open-ticket/) en précisant l’organisation.
+
+L’accès prend fin immédiatement si vous quittez l’organisation, si son contrat Enterprise se termine ou si Klastro le retire. Les connexions déjà approuvées cessent alors aussi d’y fonctionner.
+
 ## Fonctionnement des accès
 
 ### Vous vous connectez avec votre compte Klastro
 
 Aucune clé d’API à copier. La première fois que votre assistant appelle Klastro, il ouvre votre navigateur sur la page de connexion de Klastro. Vous vous connectez comme d’habitude, puis un écran de consentement vous demande d’approuver la connexion. L’assistant ne voit jamais votre mot de passe.
 
-### Vous choisissez l’organisation et les autorisations
+### Vous choisissez les organisations et les autorisations
 
 L’écran de consentement, intitulé d’après l’application (par exemple *« Claude Code demande l’accès à votre compte Klastro »*), vous demande de choisir :
 
-- **Organisation** : l’application agira uniquement dans cette organisation. Pour travailler dans une autre, reconnectez-vous et choisissez-la.
+- **Organisations** : cochez-en une ou plusieurs. L’application ne peut agir que dans celles que vous cochez. Toutes vos organisations sont listées ; celles marquées **Désactivée** n’ont pas l’accès MCP et ne peuvent pas être cochées. Pour changer votre choix plus tard, reconnectez l’application.
 - **Autorisations** :
 
   | Autorisation | Ce qu’elle permet |
@@ -63,7 +72,7 @@ N’autorisez que les applications que vous venez de lancer vous-même. Un assis
 
 ### Vous pouvez révoquer l’accès à tout moment
 
-Votre page **Profil** liste toutes les applications que vous avez autorisées sous **Applications connectées**, avec leurs autorisations et leur organisation. Sélectionnez **Révoquer** à côté de l’une d’elles pour lui couper l’accès immédiatement : ses jetons cessent de fonctionner et elle devra redemander votre autorisation.
+Votre page **Profil** liste toutes les applications que vous avez autorisées sous **Applications connectées**, avec leurs autorisations et leurs organisations. Sélectionnez **Révoquer** à côté de l’une d’elles pour lui couper l’accès immédiatement : ses jetons cessent de fonctionner et elle devra redemander votre autorisation.
 
 ### Limites d’utilisation
 
