@@ -11,7 +11,7 @@ Cette page explique comment ajouter Klastro à votre assistant IA. Tous les clie
 
 ## Avant de commencer
 
-- Un compte Klastro membre d’au moins une organisation. Sans organisation, l’écran de consentement affiche **Aucune organisation** et vous demande d’en rejoindre ou d’en créer une.
+- Un compte Klastro disposant de l’accès MCP dans au moins une organisation. Tous les membres d’une organisation Enterprise l’ont ; sinon, c’est Klastro qui l’active pour vous. Voir [Qui peut l’utiliser](/mcp/overview/#qui-peut-lutiliser).
 - Un client MCP qui prend en charge les **serveurs distants en HTTP** avec **connexion OAuth**.
 - L’adresse du serveur :
 
@@ -191,7 +191,7 @@ Après la connexion, Klastro affiche un écran de consentement intitulé d’apr
 
 <Steps>
 
-1. Sous **Organisation**, choisissez l’organisation dans laquelle l’assistant travaillera. Il agit uniquement dans celle-ci.
+1. Sous **Organisations**, cochez chaque organisation dans laquelle l’assistant peut travailler. Il ne peut agir que dans celles-ci. Les organisations marquées **Désactivée** n’ont pas l’accès MCP et ne peuvent pas être cochées.
 
 2. Sous **Autorisations**, cochez ce que vous autorisez :
    - **Lecture** pour consulter les scénarios, sessions, évaluations et rapports ;
@@ -205,7 +205,7 @@ Après la connexion, Klastro affiche un écran de consentement intitulé d’apr
 La page affiche **Retour vers l’application…** et vous renvoie vers votre assistant. Demandez-lui quelque chose de simple, comme *« Liste les scénarios Klastro que je peux lancer »*, pour vérifier la connexion.
 
 :::tip
-Pour utiliser Klastro dans une deuxième organisation, ajoutez le serveur une seconde fois sous un autre nom (par exemple `klastro-acme`) et choisissez l’autre organisation sur l’écran de consentement.
+Si vous avez coché plusieurs organisations, précisez dans votre demande celle dont vous parlez, par exemple *« Liste les Assessments d’Acme »*. Pour ajouter ou retirer une organisation plus tard, reconnectez l’application et modifiez votre sélection.
 :::
 
 ## Révoquer une connexion
@@ -217,10 +217,12 @@ Ouvrez votre page **Profil** dans app.klastro.io. Sous **Applications connectée
 | Symptôme | Solution |
 |---|---|
 | L’écran de consentement affiche **Aucune organisation**. | Rejoignez ou créez une organisation dans app.klastro.io, puis reconnectez-vous. |
+| Une organisation est marquée **Désactivée**, ou l’écran indique que l’accès MCP n’est activé dans aucune de vos organisations. | [Demandez à Klastro](/support/open-ticket/) d’activer l’accès MCP pour vous dans cette organisation. |
 | **La connexion n’a pas abouti** | Relancez la connexion depuis votre application. |
+| **Sélectionnez au moins une organisation.** | Cochez une organisation marquée **Activée**. |
 | **Sélectionnez au moins une autorisation.** | Cochez **Lecture**, **Écriture** ou les deux avant de sélectionner **Autoriser**. |
 | L’assistant indique qu’une action n’est pas autorisée pour le jeton. | Vous n’avez approuvé que la **Lecture**. Révoquez l’application depuis votre **Profil** et reconnectez-vous avec l’**Écriture**. |
-| L’assistant ne voit pas un scénario, un Assessment ou un rapport visible dans l’application. | Il est probablement connecté à une autre organisation. Vérifiez l’organisation indiquée sous **Applications connectées** dans votre **Profil**. |
+| L’assistant ne voit pas un scénario, un Assessment ou un rapport visible dans l’application. | Vous n’avez probablement pas coché cette organisation, ou votre accès MCP y a pris fin. Vérifiez les organisations indiquées sous **Applications connectées** dans votre **Profil**, puis reconnectez l’application. |
 | Les requêtes sont refusées après une rafale d’activité. | Vous avez atteint la limite de 120 requêtes par minute. Patientez un instant et réessayez. |
 
 Si le problème persiste, [ouvrez un ticket d’assistance](/support/open-ticket/) dans la catégorie **Compte et accès**.

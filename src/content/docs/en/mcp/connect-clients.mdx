@@ -11,7 +11,7 @@ This page shows how to add Klastro to your AI assistant. Every client uses the s
 
 ## Before you start
 
-- A Klastro account that belongs to at least one organization. Without one, the consent screen shows **No organization** and asks you to join or create an organization first.
+- A Klastro account with MCP access in at least one organization. Every member of an Enterprise organization has it; otherwise Klastro turns it on for you. See [Who can use it](/en/mcp/overview/#who-can-use-it).
 - An MCP client that supports **remote servers over HTTP** with **OAuth sign-in**.
 - The server address:
 
@@ -191,7 +191,7 @@ After you sign in, Klastro shows a consent screen titled with the application's 
 
 <Steps>
 
-1. Under **Organization**, choose the organization the assistant will work in. It acts only in this one.
+1. Under **Organizations**, tick each organization the assistant may work in. It can act only in those. Organizations marked **Disabled** do not have MCP access and cannot be ticked.
 
 2. Under **Permissions**, tick what you allow:
    - **Read** to look at scenarios, sessions, assessments and reports;
@@ -205,7 +205,7 @@ After you sign in, Klastro shows a consent screen titled with the application's 
 The page shows **Returning to the application…** and hands you back to your assistant. Ask it something simple, such as *"List the Klastro scenarios I can start"*, to check the connection.
 
 :::tip
-To use Klastro in a second organization, add the server a second time under another name (for example `klastro-acme`) and pick the other organization on the consent screen.
+If you ticked several organizations, name the one you mean in your request, for example *"List the assessments in Acme"*. To add or remove an organization later, connect again and change your selection.
 :::
 
 ## Revoke a connection
@@ -217,10 +217,12 @@ Open your **Profile** page in app.klastro.io. Under **Connected applications**, 
 | Symptom | Fix |
 |---|---|
 | The consent screen shows **No organization**. | Join or create an organization in app.klastro.io, then connect again. |
+| An organization is marked **Disabled**, or the screen says that MCP access is not enabled in any of your organizations. | [Ask Klastro](/en/support/open-ticket/) to turn on MCP access for you in that organization. |
 | **Sign-in did not complete** | Start the sign-in again from your application. |
+| **Select at least one organization.** | Tick an organization marked **Enabled**. |
 | **Select at least one permission.** | Tick **Read**, **Write** or both before selecting **Allow**. |
 | The assistant says an action is not allowed for the token. | You approved **Read** only. Revoke the application from your **Profile** and connect again with **Write**. |
-| The assistant cannot see a scenario, assessment or report you can see in the app. | It is probably connected to another organization. Check the organization listed under **Connected applications** on your **Profile**. |
+| The assistant cannot see a scenario, assessment or report you can see in the app. | That organization is probably not one you ticked, or your MCP access there has ended. Check the organizations listed under **Connected applications** on your **Profile**, then connect again. |
 | Requests are refused after a burst of activity. | You reached the limit of 120 requests a minute. Wait a moment and try again. |
 
 If the problem persists, [open a support ticket](/en/support/open-ticket/) with the category **Account & access**.
