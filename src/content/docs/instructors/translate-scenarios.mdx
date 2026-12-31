@@ -1,0 +1,109 @@
+---
+title: Traduire un scénario
+description: Traduisez un scénario du Scenario Studio avec votre propre assistant IA ou à la main, relisez et approuvez le résultat, et gardez des traductions justes quand le scénario change.
+sidebar:
+  order: 4.5
+---
+
+import { Steps } from '@astrojs/starlight/components';
+
+Un scénario est écrit dans une seule langue, sa **Langue du contenu**. Vous pouvez y ajouter une
+traduction, pour que les apprenants qui utilisent Klastro dans l’autre langue lisent le titre, la
+description, les tâches et les indices dans la leur. Le lab, lui, ne change pas : même environnement,
+mêmes vérifications, mêmes points.
+
+Les apprenants ne voient une traduction qu’une fois que vous l’avez approuvée. Jusque-là, ils lisent
+le scénario dans sa langue d’origine.
+
+Il vous faut un accès au Scenario Studio et un brouillon dont le texte vous convient : la traduction
+part du texte du brouillon.
+
+## Traduire avec votre assistant IA
+
+Klastro ne traduit pas à votre place. C’est votre propre assistant qui le fait, connecté à Klastro par
+[MCP](/mcp/overview/), avec votre abonnement à cet assistant. Le texte du scénario lui est envoyé.
+
+<Steps>
+
+1. Ouvrez le brouillon et cliquez sur **Traductions** dans la barre d’outils.
+
+2. Sous **Traduire avec votre assistant IA**, cliquez sur **Copier le prompt**, puis collez-le dans
+   votre assistant.
+
+3. L’assistant lit le scénario, le traduit et envoie la traduction à Klastro. Klastro refuse une
+   traduction qui modifie une commande, un lien ou la mise en forme du texte, et indique à l’assistant
+   ce qu’il doit corriger.
+
+4. De retour dans **Traductions**, la langue est **En relecture**. Cliquez sur **Relire**.
+
+</Steps>
+
+Si le prompt ne s’affiche pas, l’accès MCP n’est pas activé pour vous dans cette organisation
+(voir [Qui peut l’utiliser](/mcp/overview/#qui-peut-lutiliser)). Vous pouvez toujours traduire à la main.
+
+## Traduire à la main
+
+<Steps>
+
+1. Ouvrez le brouillon et cliquez sur **Traductions** dans la barre d’outils.
+
+2. À côté de la langue, cliquez sur **Traduire à la main**.
+
+3. Remplissez les champs. L’original est à gauche, votre traduction à droite. **Champ suivant à
+   traduire** vous amène au prochain champ restant.
+
+4. Cliquez sur **Enregistrer**. Vous pouvez enregistrer une traduction inachevée et y revenir.
+
+</Steps>
+
+Gardez le code, les commandes, les liens et le texte entre chevrons comme `<pod-name>` exactement tels
+qu’ils sont dans l’original. Quand quelque chose ne correspond pas, le problème s’affiche à côté du
+champ.
+
+## Relire et approuver
+
+<Steps>
+
+1. Dans **Traductions**, cliquez sur **Relire** à côté de la langue.
+
+2. Comparez chaque champ à l’original. Corrigez ce qui doit l’être, puis cliquez sur **Enregistrer**.
+
+3. Cliquez sur **Approuver**. Le bouton est disponible quand tous les champs sont traduits et
+   enregistrés.
+
+</Steps>
+
+Si le texte du brouillon est déjà publié, les apprenants reçoivent la traduction aussitôt. Sinon, elle
+est mise en ligne à la prochaine publication du scénario.
+
+Un assistant ne peut jamais approuver une traduction, même s’il l’a écrite.
+
+| Statut | Signification |
+|---|---|
+| **En relecture** | En attente de votre approbation. |
+| **Approuvée** | Approuvée, mais pas encore visible par les apprenants. |
+| **En ligne** | Les apprenants voient exactement ce texte. |
+| **Obsolète** | Le texte du scénario a changé depuis. Certains champs peuvent être à retraduire. |
+
+## Quand le texte du scénario change
+
+Modifier un titre, la description, une consigne ou un indice rend ses traductions **Obsolète**. Les
+vérifications, les points, les étapes de setup et l’ordre des tâches n’ont pas cet effet.
+
+Si les apprenants ont déjà une traduction, vous ne pouvez pas publier le nouveau texte tant que cette
+langue n’est pas traitée : personne ne suit ainsi des consignes qui ne correspondent plus au lab.
+**Publier** affiche les langues concernées. Pour chacune, au choix :
+
+- retraduisez les champs modifiés, avec votre assistant ou avec **Modifier à la main**, puis approuvez ;
+- ou cliquez sur **Retirer**. Les apprenants lisent alors le scénario dans sa langue d’origine.
+
+Dans la relecture, un champ dont l’original a changé porte la mention **Texte d’origine modifié**. Si sa
+traduction convient toujours, cochez **La traduction reste juste** au lieu de la ressaisir.
+
+## Retirer une traduction
+
+Dans **Traductions**, cliquez sur **Retirer** à côté de la langue, puis sur **Retirer la traduction**.
+
+:::caution
+Le texte traduit est supprimé, et les apprenants reviennent aussitôt à la langue d’origine.
+:::

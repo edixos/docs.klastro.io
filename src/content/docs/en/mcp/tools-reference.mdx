@@ -100,6 +100,10 @@ The Klastro MCP server exposes the tools below. Your AI client lists them under 
 | `delete_studio_draft` | Deletes a draft. Scenarios already published from it stay. | Write | No |
 | `validate_studio_draft` | Checks a draft without publishing it and reports problems per step. | Write | No |
 | `publish_studio_draft` | Publishes a draft as a scenario, or updates the published scenario. | Write | No |
+| `list_scenario_translations` | Lists a draft's translations, their status, and the languages that keep it from being published. | Read | No |
+| `get_scenario_translation_source` | Returns a draft's text with its current translation, which fields to translate, and how to translate them. | Read | No |
+| `submit_scenario_translation` | Sends a translation for you to [review and approve](/en/instructors/translate-scenarios/) in Scenario Studio. Refused if it changes code, links or the layout. | Write | No |
+| `remove_scenario_translation` | Deletes a translation. Learners go back to the original language at once. | Write | No |
 | `list_environment_providers` | Lists the environment types you can choose for a scenario. | Read | No |
 | `start_studio_preview` | Starts a live preview lab from the draft. Previews do not consume credits. | Write | No |
 | `get_studio_preview_status` | Returns the state of the running preview. | Read | No |

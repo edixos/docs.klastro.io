@@ -1,0 +1,107 @@
+---
+title: Translate a scenario
+description: Translate a Scenario Studio scenario with your own AI assistant or by hand, review and approve the result, and keep translations right when the scenario changes.
+sidebar:
+  order: 4.5
+---
+
+import { Steps } from '@astrojs/starlight/components';
+
+A scenario is written in one language, its **Content language**. You can add a translation so
+that learners who use Klastro in the other language read the title, the description, the tasks and
+the hints in theirs. The lab itself does not change: same environment, same checks, same points.
+
+Learners see a translation only once you have approved it. Until then, they read the scenario in
+its original language.
+
+You need access to Scenario Studio and a draft that says what you want it to say: the translation is
+made from the draft's text.
+
+## Translate with your AI assistant
+
+Klastro does not translate for you. Your own assistant does, connected to Klastro through
+[MCP](/en/mcp/overview/), with your subscription to that assistant. The text of the scenario is sent
+to it.
+
+<Steps>
+
+1. Open the draft and click **Translations** in the toolbar.
+
+2. Under **Translate with your AI assistant**, click **Copy the prompt**, then paste it into your
+   assistant.
+
+3. The assistant reads the scenario, translates it and sends the translation to Klastro. Klastro
+   refuses a translation that changes a command, a link or the layout of the text, and tells the
+   assistant what to correct.
+
+4. Back in **Translations**, the language is **In review**. Click **Review**.
+
+</Steps>
+
+If you don't see the prompt, MCP access is not enabled for you in this organization
+(see [Who can use it](/en/mcp/overview/#who-can-use-it)). You can still translate by hand.
+
+## Translate by hand
+
+<Steps>
+
+1. Open the draft and click **Translations** in the toolbar.
+
+2. Next to the language, click **Translate by hand**.
+
+3. Fill in the fields. The original is on the left, your translation on the right. **Next field to
+   translate** takes you to the next one left.
+
+4. Click **Save**. You can save an unfinished translation and come back to it.
+
+</Steps>
+
+Keep code, commands, links and text in angle brackets such as `<pod-name>` exactly as they are in the
+original. When something does not match, the problem is shown next to the field.
+
+## Review and approve
+
+<Steps>
+
+1. In **Translations**, click **Review** next to the language.
+
+2. Read each field against the original. Correct what needs it, then click **Save**.
+
+3. Click **Approve**. The button is available once every field is translated and saved.
+
+</Steps>
+
+If the draft's text is already published, learners get the translation at once. Otherwise it goes
+live the next time you publish the scenario.
+
+An assistant can never approve a translation, even one it wrote.
+
+| Status | What it means |
+|---|---|
+| **In review** | Waiting for your approval. |
+| **Approved** | Approved, but not visible to learners yet. |
+| **Live** | Learners see exactly this text. |
+| **Out of date** | The scenario's text changed since. Some fields may need translating again. |
+
+## When the scenario's text changes
+
+Changing a title, the description, an instruction or a hint makes its translations **Out of date**.
+Checks, points, setup steps and the order of the tasks don't.
+
+If learners already have a translation, you can't publish the new text until that language is dealt
+with, so that nobody follows instructions that no longer match the lab. **Publish** lists the languages
+concerned. For each one, either:
+
+- translate the changed fields again, with your assistant or with **Edit by hand**, then approve;
+- or click **Remove**. Learners then read the scenario in its original language.
+
+In the review, a field whose original changed is marked **Original text changed**. If its translation
+is still right, tick **The translation is still right** instead of typing it again.
+
+## Remove a translation
+
+In **Translations**, click **Remove** next to the language, then **Remove translation**.
+
+:::caution
+The translated text is deleted, and learners go back to the original language at once.
+:::

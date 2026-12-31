@@ -100,6 +100,10 @@ Le serveur MCP de Klastro expose les outils ci-dessous. Votre client IA les list
 | `delete_studio_draft` | Supprime un brouillon. Les scénarios déjà publiés à partir de celui-ci sont conservés. | Écriture | Non |
 | `validate_studio_draft` | Vérifie un brouillon sans le publier et signale les problèmes étape par étape. | Écriture | Non |
 | `publish_studio_draft` | Publie un brouillon comme scénario, ou met à jour le scénario publié. | Écriture | Non |
+| `list_scenario_translations` | Liste les traductions d’un brouillon, leur statut et les langues qui empêchent de le publier. | Lecture | Non |
+| `get_scenario_translation_source` | Renvoie le texte d’un brouillon et sa traduction actuelle, les champs à traduire et la façon de les traduire. | Lecture | Non |
+| `submit_scenario_translation` | Envoie une traduction que vous [relisez et approuvez](/instructors/translate-scenarios/) dans le Scenario Studio. Refusée si elle modifie le code, les liens ou la mise en forme. | Écriture | Non |
+| `remove_scenario_translation` | Supprime une traduction. Les apprenants reviennent aussitôt à la langue d’origine. | Écriture | Non |
 | `list_environment_providers` | Liste les types d’environnement disponibles pour un scénario. | Lecture | Non |
 | `start_studio_preview` | Lance un lab d’aperçu en direct à partir du brouillon. Les aperçus ne consomment pas de crédits. | Écriture | Non |
 | `get_studio_preview_status` | Renvoie l’état de l’aperçu en cours. | Lecture | Non |
