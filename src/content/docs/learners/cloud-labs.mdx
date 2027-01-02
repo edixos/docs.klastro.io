@@ -1,0 +1,41 @@
+---
+title: Labs sur un cloud simulé
+description: Ce qu’est le compte AWS d’un lab cloud, ce qu’il ne sait pas faire, et comment protéger votre propre compte.
+sidebar:
+  order: 7
+---
+
+Certains labs portent sur un fournisseur cloud, comme AWS. Ils affichent le badge **AWS simulé** et se trouvent sur l’étagère **Cloud** du catalogue. Vous apprenez avec les vrais outils du fournisseur, sur un compte qui n’existe que dans votre lab.
+
+## Ce que vous obtenez
+
+Votre lab a deux parties : une machine Linux, où s’ouvre votre terminal, et un compte AWS simulé qui n’est qu’à vous. La machine est prête à l’utiliser :
+
+- la ligne de commande AWS (`aws`), OpenTofu (`tofu`) et Python avec `boto3` sont installés ;
+- une clé se trouve déjà dans `~/.aws`, pour un utilisateur nommé `learner` qui administre le compte ;
+- le compte répond à l’adresse `http://cloud.internal`, et les outils la connaissent déjà.
+
+Votre travail dans le compte est conservé quand vous mettez le lab en pause, et supprimé quand le lab se termine. Rien de ce que vous créez ne coûte d’argent chez AWS. Le lab lui-même consomme des crédits comme toute autre machine Linux : voir [Forfaits et crédits](/billing/plans-and-credits/).
+
+## Ce qui diffère du vrai AWS
+
+Les permissions sont vraiment appliquées : un appel refusé l’est pour la même raison que sur AWS. D’autres choses diffèrent :
+
+- Seuls les services utilisés par les labs sont disponibles : IAM, STS, S3, SQS, SNS, DynamoDB, et la partie réseau d’EC2.
+- Un réseau que vous construisez est enregistré, mais aucun trafic n’y passe, et il n’y a pas de serveur à démarrer.
+- Il n’y a pas de console web AWS. Vous travaillez dans le terminal.
+- Les modifications s’appliquent tout de suite, alors qu’AWS peut mettre quelques secondes.
+- Dans un bucket, un fichier ou un dossier au premier niveau ne peut pas s’appeler `health`, et son nom ne peut pas commencer par `_`.
+- Chaque commande `aws` prend deux ou trois secondes.
+
+Chaque lab vous prévient quand une différence compte pour ce que vous faites.
+
+:::danger[Ne saisissez jamais de vrais identifiants]
+Aucun lab n’a besoin de vos propres clés AWS. Si vous les saisissez dans le lab, ses commandes pourraient modifier votre vrai compte et vous coûter de l’argent.
+:::
+
+## Labs cloud et évaluations
+
+Les recruteurs ne peuvent pas ajouter ces labs à une évaluation. Une simulation peut se comporter autrement que le vrai fournisseur, et un candidat ne doit pas perdre de points pour cela.
+
+Klastro n’est ni affilié à Amazon Web Services ni approuvé par lui.
