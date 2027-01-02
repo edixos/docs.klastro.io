@@ -1,0 +1,41 @@
+---
+title: Labs on a simulated cloud
+description: What the AWS account in a cloud lab is, what it can't do, and how to keep your own account safe.
+sidebar:
+  order: 7
+---
+
+Some labs teach a cloud provider, such as AWS. They carry the **Simulated AWS** badge and sit on the **Cloud** shelf of the catalog. You learn with the provider's real tools, on an account that exists only in your lab.
+
+## What you get
+
+Your lab has two parts: a Linux machine, where your terminal opens, and a simulated AWS account that is yours alone. The machine is ready to use it:
+
+- the AWS command line (`aws`), OpenTofu (`tofu`) and Python with `boto3` are installed;
+- a key is already in `~/.aws`, for a user named `learner` who administers the account;
+- the account answers at `http://cloud.internal`, and the tools already know this address.
+
+Your work in the account is kept when you pause the lab, and deleted when the lab ends. Nothing you create costs money on AWS. The lab itself uses credits like any other Linux machine: see [Plans and credits](/en/billing/plans-and-credits/).
+
+## What is different from the real AWS
+
+Permissions are really enforced: a refused call is refused for the same reason as on AWS. Other things differ:
+
+- Only the services that the labs use are available: IAM, STS, S3, SQS, SNS, DynamoDB, and the network part of EC2.
+- A network you build is recorded, but no traffic goes through it, and there are no servers to start.
+- There is no AWS web console. You work in the terminal.
+- Changes apply at once, where AWS can take a few seconds.
+- In a bucket, a file or folder at the top level can't be called `health`, and its name can't start with `_`.
+- Each `aws` command takes two or three seconds.
+
+Each lab tells you when a difference matters for what you are doing.
+
+:::danger[Never enter real credentials]
+No lab needs your own AWS keys. If you type them in the lab, its commands could change your real account and cost you money.
+:::
+
+## Cloud labs and assessments
+
+Recruiters can't add these labs to an assessment. A simulation can behave differently from the real provider, and a candidate must not lose points for that.
+
+Klastro is not affiliated with or endorsed by Amazon Web Services.
